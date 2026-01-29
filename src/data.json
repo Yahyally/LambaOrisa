@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Lattafa Eclair",
+    "price": 45,
+    "subTitle":"null",
+    "image": "/images/img2.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lattafa Yara Collection",
+    "price": 45,
+    "subTitle":"null",
+    "image": "/images/img1.png"
+  },
+  {
+    "id": 3,
+    "name": "Giorgio Armani",
+    "price": 30,
+    "subTitle":"null",
+    "image": "/images/img3.jpg"
+  }
+  ,
+  {
+    "id": 4,
+    "name": "Sauvage",
+    "subTitle":"Dior",
+    "price": 33,
+    "image": "/images/img4.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Boss Hugo",
+    "subTitle":"Led Tonic",
+    "price": 33,
+    "image": "/images/img5.jpg"
+  }
+]
